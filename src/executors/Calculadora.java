@@ -13,5 +13,6 @@ public class Calculadora {
 		b.join();
 		
 		System.out.println(a.getRes() + b.getRes());
+		System.out.println("tengo que estudiar");
 	}
 }
