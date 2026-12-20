@@ -32,7 +32,7 @@ public class Buffer {
 			}
 		}
 		this.lleno = false;
-		System.out.println("Sacado valor: " + dato);
+		System.out.println("Sacado valor: " + dato + "hola");
 		notifyAll();
 		return dato;
 	}
